@@ -1,0 +1,25 @@
+\t (00:00:25) sigxp 16.6 P002 (v16-6-112D) Windows 32
+\t (00:00:25)     Journal start - Sat Dec 13 21:21:26 2025
+\t (00:00:25)         Host=LAPTOP-1QDVH5MJ User=mlsur Pid=11108 CPUs=8
+\t (00:00:25) 
+\t (00:00:25) Starting new design...
+\i (00:00:27) trapsize 1421
+\i (00:00:27) trapsize 1365
+\i (00:00:27) trapsize 1431
+\i (00:00:27) trapsize 1533
+\i (00:00:27) trapsize 1801
+\i (00:00:27) trapsize 9004
+\t (00:00:29) Starting new design...
+\i (00:00:29) trapsize 9004
+\i (00:00:29) trapsize 9004
+\i (00:00:29) trapsize 9004
+\i (00:00:29) trapsize 32
+   (00:00:29) Loading sigxp.cxt 
+   (00:00:29) Loading signal.cxt 
+   (00:00:29) Loading sxutil.cxt 
+   (00:00:29) Loading axlcore.cxt 
+   (00:00:29) Loading skillExt.cxt 
+   (00:00:38) Loading fputil.cxt 
+\i (00:00:38) sigxp background 
+\i (00:00:38) exit 
+\t (00:00:39)     Journal end - Sat Dec 13 21:21:40 2025

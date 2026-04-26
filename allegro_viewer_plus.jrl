@@ -1,0 +1,27 @@
+\t (00:00:06) allegro_viewer_plus 16.6 P004 (v16-6-112D) Windows 32
+\t (00:00:06)     Journal start - Mon Feb 16 19:25:18 2026
+\t (00:00:06)         Host=LAPTOP-1QDVH5MJ User=mlsur Pid=1940 CPUs=8
+\t (00:00:06) 
+\t (00:00:08) Opening existing design...
+\w (00:00:08) WARNING(SPMHDB-214): Allegro Physical Viewer opening an Allegro Editor design.
+\w (00:00:08) WARNING(SPMHDB-213): DRC set to "out of date". This product supports a different DRC set than last product used on drawing.
+\w (00:00:08) WARNING(SPMHOD-34): Design was last saved by lower capability product (Allegro Editor). DRC is set out-of-date, you may wish to update DRC to reflect current rules.
+\i (00:00:10) fillin confirm
+\d (00:00:10) Database opened: C:/SPB_Data/LED_BOARD.brd
+\t (00:00:11) Grids are drawn 256.0, 256.0 apart for enhanced viewability.
+\i (00:00:11) trapsize 1304
+\i (00:00:11) trapsize 1259
+\i (00:00:11) trapsize 1312
+\i (00:00:12) trapsize 1009
+\i (00:00:12) trapsize 1009
+\t (00:00:13) Grids are drawn 64.0, 64.0 apart for enhanced viewability.
+\i (00:00:13) trapsize 734
+\i (00:02:57) zoom fit 
+\t (00:02:58) Grids are drawn 256.0, 256.0 apart for enhanced viewability.
+\i (00:02:58) trapsize 2936
+\i (00:02:58) zoom fit 
+\i (00:02:58) trapsize 2936
+\i (00:06:16) open 
+\i (00:07:04) fillin "menu_cancel"
+\i (00:07:06) exit 
+\t (00:07:08)     Journal end - Mon Feb 16 19:32:20 2026

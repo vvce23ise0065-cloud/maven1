@@ -1,0 +1,23 @@
+\t (00:00:09) apd 16.6 P004 (v16-6-112G) Windows 32
+\t (00:00:09)     Journal start - Thu Feb 05 19:37:55 2026
+\t (00:00:09)         Host=LAPTOP-1QDVH5MJ User=mlsur Pid=13508 CPUs=8
+\t (00:00:09) 
+\t (00:00:10) Opening existing design...
+\w (00:00:10) WARNING(SPMHDB-214): Allegro Package Designer L opening an Allegro XL design.
+\w (00:00:10) WARNING(SPMHDB-213): DRC set to "out of date". This product supports a different DRC set than last product used on drawing.
+\w (00:00:10) WARNING(SPMHOD-34): Design was last saved by lower capability product (Allegro XL). DRC is set out-of-date, you may wish to update DRC to reflect current rules.
+\i (00:00:15) fillin confirm
+\d (00:00:15) Database opened: C:/SPB_Data/LED_BOARD.brd
+\w (00:00:15) You are opening a BOARD design in apd. Only a limited set of commands will be available.
+\i (00:00:16) fillin confirm
+\t (00:00:16) Grids are drawn 256.0, 256.0 apart for enhanced viewability.
+\i (00:00:16) trapsize 1304
+\i (00:00:16) trapsize 1259
+\i (00:00:16) trapsize 1312
+\i (00:00:17) trapsize 1009
+\i (00:00:17) trapsize 1009
+\i (00:00:17) generaledit 
+\t (00:00:19) Grids are drawn 64.0, 64.0 apart for enhanced viewability.
+\i (00:00:19) trapsize 734
+\i (00:00:25) exit 
+\t (00:00:26)     Journal end - Thu Feb 05 19:38:12 2026

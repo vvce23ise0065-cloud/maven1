@@ -1,0 +1,15 @@
+31-01-2026 19:13:37 [16.60-p004_20121005] Log: Initializing dra paths from project cpm file ... 
+31-01-2026 19:13:37 [16.60-p004_20121005] Log: Writing data to cpm file C:/Users/mlsur/AppData/Local/Temp/mlsur_fsp/7472_fsp.cpm... 
+31-01-2026 19:13:37 [16.60-p004_20121005] Log: Missing psmpath directive in cpm file C:/Users/mlsur/AppData/Local/Temp/mlsur_fsp\7472_fsp.cpm. Using default PCB footprint(.dra) paths. 
+31-01-2026 19:13:37 [16.60-p004_20121005] Log: Scanning available rules files from C:/SPB_Data/fsp_working/project1/lrf;C:/Cadence/SPB_16.6/tools/fsp/samples/lrf/bus_interface_connectors;C:/Cadence/SPB_16.6/tools/fsp/samples/lrf/configuration_proms;C:/Cadence/SPB_16.6/tools/fsp/samples/lrf/custom_interface_models;C:/Cadence/SPB_16.6/tools/fsp/samples/lrf/generic_connectors;C:/Cadence/SPB_16.6/tools/fsp/samples/lrf/memory_protocols;C:/Cadence/SPB_16.6/tools/fsp/samples/lrf/old_lrfs ... 
+31-01-2026 19:13:37 [16.60-p004_20121005] Log: Found 266 rules files. 
+31-01-2026 19:13:37 [16.60-p004_20121005] Log: Loading parts from cache... 
+31-01-2026 19:13:37 [16.60-p004_20121005] Log: Completed loading parts from cache. 
+31-01-2026 19:13:37 [16.60-p004_20121005] Log: Reading directive design_name from cpm file. 
+31-01-2026 19:13:37 [16.60-p004_20121005] Log: Design loaded successfully. 
+31-01-2026 19:13:37 [16.60-p004_20121005] Log: Design explorer path set to C:/SPB_Data/fsp_working/project1.
+31-01-2026 19:13:37 [16.60-p004_20121005] Log: Opened project C:/SPB_Data/fsp_working/project1/project1.fsp for editing. 
+31-01-2026 19:13:37 [16.60-p004_20121005] Log: Reading directive library from cpm file. 
+31-01-2026 19:13:55 [16.60-p004_20121005] Log: Reading directive design_name from cpm file. 
+31-01-2026 19:19:09 [16.60-p004_20121005] Log: Design explorer path set to C:/SPB_Data/fsp_working/project1.
+31-01-2026 19:19:11 [16.60-p004_20121005] Log: Closing project C:/SPB_Data/fsp_working/project1/project1.fsp. 

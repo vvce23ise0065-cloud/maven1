@@ -1,0 +1,4 @@
+Version 15.0
+START_MODULEORDER
+@hdl_practice_lib.mux2to1(sch_1)	0	0	1	0	0	
+END_MODULEORDER

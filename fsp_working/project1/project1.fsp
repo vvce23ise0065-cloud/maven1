@@ -1,0 +1,33 @@
+<!DOCTYPE design>
+<design>
+ <design_configuration>
+  <design_settings board_width="10" output_path="./output" board_height="10" unit="inch" tool_version_number="16.6.144" tool_version_disp_string="16.60-p004" net_name_template="=+=end_inst_name=+=_=+=end_pin_name" local_library_name="fsp_fe_lib" protocol_net_name_template="=+=connected_devices=+=_=+=protocol_signal_name"/>
+  <allegroconfig>
+   <symbolconfig>
+    <propertyconfig>
+     <property entity="Package" property="JEDEC_TYPE" selected="1" custom_attribute="$JEDEC_TYPE"/>
+     <property entity="Package" property="PHYS_DES_PREFIX" selected="1" custom_attribute="$InstanceNamePrefix"/>
+     <property entity="Package" property="CLASS" selected="1" custom_attribute="CLASS"/>
+    </propertyconfig>
+   </symbolconfig>
+   <schematiconfig>
+    <projectconfig top_design_name="root" schematic_name="fsp_design" generate_top_schematics="1" schematic_output_directory="./output/allegro/schematics"/>
+   </schematiconfig>
+  </allegroconfig>
+  <orcadconfig>
+   <symbolconfig>
+    <propertyconfig>
+     <property entity="Package" property="PCB Footprint" selected="1" custom_attribute="$JEDEC_TYPE"/>
+    </propertyconfig>
+   </symbolconfig>
+   <schematiconfig>
+    <projectconfig top_design_name="root" schematic_name="fsp_design" generate_top_schematics="1" schematic_output_directory="./output/OrCAD"/>
+    <propertyconfig/>
+   </schematiconfig>
+   <libraryconfig>
+    <map olb_file="./output/OrCAD/fsp_fe_lib.OLB" library="fsp_fe_lib"/>
+   </libraryconfig>
+   <settings/>
+  </orcadconfig>
+ </design_configuration>
+</design>

@@ -1,0 +1,17 @@
+\t (00:00:00) allegro_viewer_plus 16.6 P004 (v16-6-112D) Windows 32
+\t (00:00:00)     Journal start - Thu Dec 18 22:08:58 2025
+\t (00:00:00)         Host=LAPTOP-1QDVH5MJ User=mlsur Pid=16360 CPUs=8
+\t (00:00:00) 
+\t (00:00:03) Opening existing design...
+\d (00:00:03) Database opened: C:/SPB_Data/LED_BOARD.brd
+\t (00:00:04) Grids are drawn 1024.0, 1024.0 apart for enhanced viewability.
+\i (00:00:04) trapsize 3899
+\i (00:00:04) trapsize 3632
+\i (00:00:04) trapsize 3926
+\i (00:00:04) trapsize 3640
+\t (00:00:04) Grids are drawn 256.0, 256.0 apart for enhanced viewability.
+\i (00:00:04) trapsize 2800
+\t (00:00:04) Grids are drawn 1024.0, 1024.0 apart for enhanced viewability.
+\i (00:00:04) trapsize 3640
+\i (00:00:07) exit 
+\t (00:00:08)     Journal end - Thu Dec 18 22:09:06 2025

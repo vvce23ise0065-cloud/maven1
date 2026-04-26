@@ -1,0 +1,4 @@
+SUMMARY:HELP=User Favorite Settings.
+
+PSMPATH:TYPE=BUTTON:DIR_BROWSE:EFF_ONNEXTCMD:HELP=Search path for library symbols (.psm .osm .bsm .ssm .fsm).
+

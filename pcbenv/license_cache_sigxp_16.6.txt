@@ -1,0 +1,28 @@
+# SoftShare license cache file. Do not modify; automatically generated.
+# Improves tool startup performance.
+Allegro_PCB_SI_630		YES
+SiP_Digital_Layout_GXL_II		NO
+PCB_SI_MultiGigabit		YES
+SiP_Layout_XL		NO
+Allegro_PCBSI_Performance		YES
+SiP_Digital_SI_XL_II		YES
+OrCAD_Signal_Explorer		YES
+Allegro_PCBSI_SParams		YES
+SiP_RF_Layout_GXL_II		YES
+Allegro_Package_SI_L_II		YES
+Concept_HDL_studio		YES
+Concept_HDL_expert		YES
+Allegro_PCB_Design_Planner		YES
+Allegro_Package_Designer_XL_II		YES
+adv_package_designer_expert		YES
+Allegro_PCBSI_SerialLink		YES
+Allegro_PCB_HighSpeed_Option		YES
+Allegro_Viewer_Plus		YES
+OrCAD_PCB_Designer		YES
+SiP_Digital_Architect_GXL_II		YES
+Allegro_PCB_Editor_GXL		YES
+SPECCTRAQuest_signal_explorer		YES
+SPECCTRAQuest_SI_expert		YES
+OrCAD_PCB_Designer_PSpice		YES
+Allegro_Design_Editor_620		YES
+PCB_design_expert		YES

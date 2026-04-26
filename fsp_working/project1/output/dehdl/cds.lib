@@ -1,0 +1,3 @@
+SOFTINCLUDE "$CDSROOT/share/cdssetup/cds.lib"
+DEFINE fsp_fe_lib "./fsp_fe_lib"
+DEFINE project1_lib "./project1_lib"

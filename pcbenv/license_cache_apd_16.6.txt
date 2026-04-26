@@ -1,0 +1,10 @@
+# SoftShare license cache file. Do not modify; automatically generated.
+# Improves tool startup performance.
+SiP_Layout_XL		NO
+SiP_Digital_SI_XL_II		YES
+Allegro_Package_SI_L_II		YES
+Cadence_3D_Design_Viewer		YES
+adv_package_engineer_expert		YES
+Allegro_Package_Designer_XL_II		YES
+adv_package_designer_expert		YES
+Allegro_ICPDesignPartition_Opt		NO

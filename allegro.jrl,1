@@ -1,0 +1,48 @@
+\t (00:00:11) allegro 16.6 P004 (v16-6-112G) Windows 32
+\t (00:00:11)     Journal start - Tue Jan 27 21:46:58 2026
+\t (00:00:11)         Host=LAPTOP-1QDVH5MJ User=mlsur Pid=4664 CPUs=8
+\t (00:00:11) 
+\t (00:00:14) Opening existing design...
+\d (00:00:14) Database opened: C:/SPB_Data/LED_BOARD.brd
+\t (00:00:17) Grids are drawn 256.0, 256.0 apart for enhanced viewability.
+\i (00:00:17) trapsize 878
+\i (00:00:17) trapsize 857
+\i (00:00:17) trapsize 882
+\t (00:00:17) Grids are drawn 64.0, 64.0 apart for enhanced viewability.
+\i (00:00:17) trapsize 734
+\i (00:00:17) trapsize 734
+\i (00:00:18) generaledit 
+\i (00:00:27) open 
+\i (00:10:28) fillin "menu_cancel"
+\i (00:10:28) generaledit 
+\i (00:10:30) open 
+\i (00:10:49) fillin "menu_cancel"
+\i (00:10:49) generaledit 
+\i (00:11:31) xhilite 
+\i (00:11:31) xname_flush 
+\i (00:11:31) done 
+\i (00:11:31) generaledit 
+\i (00:11:37) xdehilite 
+\i (00:11:37) xname_flush 
+\i (00:11:37) done 
+\i (00:11:37) generaledit 
+\i (00:11:38) xhilite 
+\i (00:11:38) xname_flush 
+\i (00:11:38) done 
+\i (00:11:38) generaledit 
+\i (00:11:54) xdehilite 
+\i (00:11:54) xname_flush 
+\i (00:11:54) done 
+\i (00:11:54) generaledit 
+\i (00:11:55) xhilite 
+\i (00:11:55) xname_flush 
+\i (00:11:55) done 
+\i (00:11:55) generaledit 
+\i (00:12:02) xdehilite 
+\i (00:12:02) xname_flush 
+\i (00:12:02) done 
+\i (00:12:02) generaledit 
+\i (00:14:50) exit 
+\e (00:14:50) Do you want to save the changes you made to LED_BOARD.brd?
+\i (00:14:52) fillin no 
+\t (00:14:53)     Journal end - Tue Jan 27 22:01:41 2026
